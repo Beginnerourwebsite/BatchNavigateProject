@@ -3,7 +3,8 @@
 	color: white;
 	display: flex;
 	flex-wrap: wrap;
-	height: 100vh;
+	min-height: 100vh;
+	height: fit-content;
 	justify-content: center;
 	align-items: center;
 	column-gap: 10%;
@@ -14,21 +15,57 @@
 }
 
 .AboutDetails .ContactForm {
-	height: 500px;
+	min-height: 500px;
 	width: 550px;
 	background: #fff;
 	border-radius: 10px;
 	color: rgb(63, 63, 63);
 	padding: 20px;
+	height: fit-content;
+	position: relative;
+	overflow: hidden;
 }
-.AboutDetails .ContactForm input{
-width: 98%;
-margin-top: 10px;
-margin-bottom: 10px;
+
+.AboutDetails .ContactForm label {
+
+	font-weight: 500;
 }
+
+.AboutDetails .ContactForm input {
+	width: 98%;
+	/* margin-top: 10px; */
+	/* margin-bottom: 10px; */
+}
+
+#NumberCode {
+	border: 0px;
+	background-color: transparent;
+}
+
 .AboutDetails .ContactHeading {
-font-size: 50px;
+	font-size: 50px;
 }
+
 .AboutDetails .ContactInfo {
-font-size: 20px;
+	font-size: 20px;
+}
+
+.SendMessage {
+	background-color: #443a62;
+	padding: 10px;
+	color: white;
+	margin-top: 10px;
+	border-radius: 10px;
+	width: 180px;
+	margin-left: 10px;
+}
+
+.divcircel {
+	height: 200px;
+	border: 1px solid black;
+	border-radius: 50%;
+	position: absolute;
+	top: -6rem;
+    right: -7rem;
+	aspect-ratio: 1;
 }
