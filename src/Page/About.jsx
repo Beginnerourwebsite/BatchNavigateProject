@@ -153,3 +153,7 @@ export default function About() {
 //custom hooks
 //api calling with axios/fetch and diff methods (GET,POST,PUT,DELETE)
 //
+
+
+
+///how to download tempaltes and how to use in react project
